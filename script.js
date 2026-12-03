@@ -1,4 +1,4 @@
-// TANIAOS — WEBSITE INTERACTIONS
+// TANIAOS — WEBSITE INTERACTIONS & COMMAND DIRECTORY
 document.addEventListener("DOMContentLoaded", () => {
   // Loading screen: never leave the page covered if an image or resource is slow.
   const loadingScreen = document.getElementById("loadingScreen");
@@ -105,6 +105,27 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   filterButtons.forEach((button) => button.setAttribute("aria-pressed", String(button.classList.contains("active"))));
   filterCommands();
+
+  // Copy command examples from the directory.
+  const commandList = document.getElementById("commandList");
+  if (commandList) {
+    commandList.addEventListener("click", async (event) => {
+      const button = event.target.closest("[data-copy]");
+      if (!button) return;
+      const originalLabel = button.textContent;
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy || "");
+        button.textContent = "Copied! ♡";
+        button.classList.add("copied");
+      } catch {
+        button.textContent = "Copy unavailable";
+      }
+      window.setTimeout(() => {
+        button.textContent = originalLabel;
+        button.classList.remove("copied");
+      }, 1600);
+    });
+  }
 
   // Scroll-to-top control.
   const scrollTop = document.getElementById("scrollTopBtn");
