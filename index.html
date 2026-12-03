@@ -1,0 +1,653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7fa">
+  <meta name="description" content="TaniaOS — A little magic. A lot of moderation.">
+
+  <title>TaniaOS — Discord, with a little magic.</title>
+
+  <!-- FAVICON -->
+  <link
+    rel="icon"
+    type="image/jpeg"
+    href="https://i.pinimg.com/736x/f8/42/5e/f8425ec0b9fbed459ec43cdaa962dc07.jpg"
+  >
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- FLOATING SPARKLES -->
+<div class="sparkle sparkle-one">✧</div>
+<div class="sparkle sparkle-two">✦</div>
+<div class="sparkle sparkle-three">✧</div>
+
+<!-- TANIAOS LOADING SCREEN -->
+<div class="loading-screen" id="loadingScreen">
+  <div class="loading-content">
+    <img
+      src="https://i.pinimg.com/736x/f8/42/5e/f8425ec0b9fbed459ec43cdaa962dc07.jpg"
+      alt="TaniaOS cat"
+    >
+    <h2>TaniaOS</h2>
+    <p>A little magic. A lot of moderation. ♡</p>
+    <div class="loading-bar">
+      <span></span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+  <a class="brand" href="#" aria-label="TaniaOS home">
+    <span class="brand-icon">♡</span>
+    <span>TaniaOS</span>
+  </a>
+
+  <button
+    class="mobile-menu-toggle"
+    id="mobileMenuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="mainNavigation"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="nav-links" id="mainNavigation" aria-label="Main navigation">
+    <a href="#features">Features</a>
+    <a href="#commands">Commands</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <a class="nav-button" href="#invite">
+    Invite bot <span>↗</span>
+  </a>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">♡ YOUR SERVER'S NEW FAVORITE BOT</span>
+
+      <h1>
+        A little magic.<br>
+        <span>A lot of moderation.</span>
+      </h1>
+
+      <p class="hero-description">
+        Meet TaniaOS — your server's little helper.
+        Keep things organized, protected, and running smoothly,
+        all with a touch of pink.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary-button" href="#invite">
+          Add to Discord <span>↗</span>
+        </a>
+        <a class="secondary-button" href="#commands">
+          Explore commands <span>→</span>
+        </a>
+      </div>
+
+      <div class="hero-note">
+        <span class="status-dot"></span>
+        Made with love for your community.
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-glow"></div>
+
+      <div class="bot-card">
+        <div class="bot-card-top">
+          <span>✦ TANIAOS</span>
+          <span class="online">
+            <span class="status-dot"></span> ONLINE
+          </span>
+        </div>
+
+        <div class="bot-face">
+          <img
+            src="https://i.pinimg.com/736x/f8/42/5e/f8425ec0b9fbed459ec43cdaa962dc07.jpg"
+            alt="TaniaOS cat mascot"
+          >
+        </div>
+
+        <h2>hello, lovely!</h2>
+        <p>Your server is in good paws.</p>
+
+        <div class="bot-stats">
+          <div>
+            <strong>24/7</strong>
+            <span>Here for you</span>
+          </div>
+          <div>
+            <strong>♡</strong>
+            <span>Made with care</span>
+          </div>
+        </div>
+
+        <div class="bot-card-footer">
+          meow! a little bit of magic ♡
+        </div>
+      </div>
+
+      <span class="floating-heart heart-one">♡</span>
+      <span class="floating-heart heart-two">✧</span>
+      <span class="floating-heart heart-three">✿</span>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features section" id="features">
+    <div class="section-heading">
+      <span class="eyebrow">MADE TO MAKE LIFE EASIER</span>
+      <h2>Everything your server needs.</h2>
+      <p>Simple tools to help keep your community happy and organized.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <span class="feature-icon">🛡️</span>
+        <h3>Moderation</h3>
+        <p>Kick, ban, timeout, and manage your community with ease.</p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-icon">♡</span>
+        <h3>AutoMod</h3>
+        <p>Help protect your server against spam, duplicates, and excessive mentions.</p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-icon">⚙️</span>
+        <h3>Server tools</h3>
+        <p>Manage channels, prefixes, slowmode, and more.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- COMMANDS -->
+  <section class="commands section" id="commands">
+    <div class="section-heading">
+      <span class="eyebrow">YOUR COMMAND CENTER</span>
+      <h2>Explore commands.</h2>
+      <p>Click any command to learn more about it.</p>
+    </div>
+
+    <div class="commands-container">
+      <div class="command-search">
+        <span>⌕</span>
+        <input
+          type="text"
+          id="command-search"
+          placeholder="Search commands..."
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="command-filters">
+        <button class="filter-button active" data-filter="all">All commands</button>
+        <button class="filter-button" data-filter="general">General</button>
+        <button class="filter-button" data-filter="moderation">Moderation</button>
+        <button class="filter-button" data-filter="channels">Channels</button>
+        <button class="filter-button" data-filter="automod">AutoMod</button>
+      </div>
+
+      <div class="command-results">
+
+        <!-- GENERAL -->
+        <div class="command-category-heading">
+          <span>GENERAL</span>
+          <span>2 COMMANDS</span>
+        </div>
+
+        <article class="command-card" data-category="general">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;help</code>
+                <span class="command-tag">GENERAL</span>
+                <p>Displays the available TaniaOS commands.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>View the commands available to use with TaniaOS.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;help</code>
+              </div>
+              <span class="command-permission">Everyone</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="general">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;prefix</code>
+                <span class="command-tag">GENERAL</span>
+                <p>View or change the server's command prefix.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Check the current prefix or set a new one for your server.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;prefix !</code>
+              </div>
+              <span class="command-permission">Admin</span>
+            </div>
+          </details>
+        </article>
+
+        <!-- MODERATION -->
+        <div class="command-category-heading">
+          <span>MODERATION</span>
+          <span>8 COMMANDS</span>
+        </div>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;kick</code>
+                <span class="command-tag">MODERATION</span>
+                <p>Remove a member from the server.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Kick a member from your server. You can include a reason.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;kick @user reason</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;ban</code>
+                <span class="command-tag">MODERATION</span>
+                <p>Ban a member from the server.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Ban a member from your server, with an optional reason.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;ban @user reason</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;purge</code>
+                <span class="command-tag">MODERATION</span>
+                <p>Delete multiple recent messages.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Remove a specified number of recent messages from a channel.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;purge 10</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;timeout</code>
+                <span class="command-tag">MODERATION</span>
+                <p>Temporarily timeout a member.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Apply a temporary timeout to a member.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;timeout @user 10m</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;untimeout</code>
+                <span class="command-tag">MODERATION</span>
+                <p>Remove a member's timeout.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Remove an active timeout from a member.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;untimeout @user</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;warn</code>
+                <span class="command-tag">MODERATION</span>
+                <p>Give a member a warning.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Issue a warning to a member, optionally including a reason.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;warn @user reason</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;warnings</code>
+                <span class="command-tag">MODERATION</span>
+                <p>View a member's warning history.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Check the saved warnings for a member.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;warnings @user</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="moderation">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;clearwarnings</code>
+                <span class="command-tag">MODERATION</span>
+                <p>Clear a member's saved warnings.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Clear the saved warning history for a member.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;clearwarnings @user</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <!-- CHANNEL MANAGEMENT -->
+        <div class="command-category-heading">
+          <span>CHANNEL MANAGEMENT</span>
+          <span>3 COMMANDS</span>
+        </div>
+
+        <article class="command-card" data-category="channels">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;lock</code>
+                <span class="command-tag">CHANNELS</span>
+                <p>Lock a channel to prevent messages.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Lock the current channel or specify another channel.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;lock</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="channels">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;unlock</code>
+                <span class="command-tag">CHANNELS</span>
+                <p>Unlock a previously locked channel.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Allow members to send messages in a locked channel again.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;unlock</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="channels">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;slowmode</code>
+                <span class="command-tag">CHANNELS</span>
+                <p>Set or remove a channel's slowmode.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Set a slowmode delay or turn slowmode off.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;slowmode 5</code>
+              </div>
+              <span class="command-permission">Moderators</span>
+            </div>
+          </details>
+        </article>
+
+        <!-- AUTOMOD -->
+        <div class="command-category-heading">
+          <span>AUTOMOD</span>
+          <span>4 COMMANDS</span>
+        </div>
+
+        <article class="command-card" data-category="automod">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;automod status</code>
+                <span class="command-tag">AUTOMOD</span>
+                <p>View the current AutoMod settings.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>See which AutoMod protections are currently enabled.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;automod status</code>
+              </div>
+              <span class="command-permission">Everyone</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="automod">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;automod spam on/off</code>
+                <span class="command-tag">AUTOMOD</span>
+                <p>Enable or disable spam detection.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Change the spam detection setting for your server.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;automod spam on</code>
+              </div>
+              <span class="command-permission">Admin</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="automod">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;automod duplicates on/off</code>
+                <span class="command-tag">AUTOMOD</span>
+                <p>Enable or disable duplicate message detection.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Change the duplicate message detection setting.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;automod duplicates on</code>
+              </div>
+              <span class="command-permission">Admin</span>
+            </div>
+          </details>
+        </article>
+
+        <article class="command-card" data-category="automod">
+          <details class="command-details">
+            <summary>
+              <div class="command-summary-info">
+                <code>;automod mentions on/off</code>
+                <span class="command-tag">AUTOMOD</span>
+                <p>Enable or disable excessive mention detection.</p>
+              </div>
+              <span class="command-arrow">⌄</span>
+            </summary>
+            <div class="command-expanded">
+              <p>Change the excessive mention detection setting.</p>
+              <div class="command-example">
+                <span>EXAMPLE</span>
+                <code>;automod mentions on</code>
+              </div>
+              <span class="command-permission">Admin</span>
+            </div>
+          </details>
+        </article>
+
+        <!-- NO RESULTS -->
+        <div class="no-results" id="no-results" hidden>
+          <span>♡</span>
+          <h3>No commands found</h3>
+          <p>Try another search or category.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="about-inner">
+      <span class="eyebrow">A LITTLE ABOUT US</span>
+      <h2>Small bot. Big heart.</h2>
+      <p>
+        TaniaOS was made to bring helpful moderation tools
+        and a little personality to Discord communities.
+        Because keeping a server safe can still be cute.
+      </p>
+      <span class="about-signature">meow! ♡</span>
+    </div>
+  </section>
+
+  <!-- INVITE -->
+  <section class="invite-section" id="invite">
+    <span class="eyebrow">READY TO GET STARTED?</span>
+    <h2>Let's make your server a little sweeter.</h2>
+    <p>Bring TaniaOS into your community.</p>
+
+    <a class="primary-button" href="#" id="invite-button">
+      Invite TaniaOS ↗
+    </a>
+
+    <small>♡ Your new favorite server helper.</small>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <a class="brand" href="#">
+    <span class="brand-icon">♡</span> TaniaOS
+  </a>
+
+  <span>Made with love. TaniaOS © 2026</span>
+  <span>meow! ♡</span>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+  ↑
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
