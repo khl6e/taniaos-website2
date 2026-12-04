@@ -246,7 +246,7 @@ app.get("/auth/discord/callback", requireConfig, async (req, res) => {
           return res.status(500).send("Could not save your login session.");
         }
 
-        res.redirect("/dashboard");
+        res.redirect(DASHBOARD_ORIGIN + "/taniaos-website2/dashboard/");
       });
     });
 
