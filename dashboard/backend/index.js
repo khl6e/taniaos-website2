@@ -295,6 +295,7 @@ app.get("/api/guilds", requireLogin, async (req, res) => {
     const guilds = await response.json();
 
     if (!response.ok) {
+      console.error("Discord guild API failed:", response.status, guilds);
       return res.status(response.status).json({
         error: "Could not load Discord servers."
       });
