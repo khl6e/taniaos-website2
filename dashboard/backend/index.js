@@ -69,6 +69,14 @@ function requireConfig(req, res, next) {
   next();
 }
 
+app.get("/debug-session", (req, res) => {
+  res.json({
+    sessionID: req.sessionID ? "present" : "missing",
+    loggedIn: !!req.session.user,
+    cookieReceived: !!req.headers.cookie
+  });
+});
+
 // Require Discord login
 function requireLogin(req, res, next) {
   if (!req.session.user) {
