@@ -365,7 +365,10 @@ document.addEventListener("DOMContentLoaded", () => {
       const contentType = response.headers.get("content-type") || "";
 
       if (!response.ok || !contentType.includes("application/json")) {
-        throw new Error("Please log in to Discord again.");
+        const errorBody = await response.text();
+        throw new Error(
+          `Guild request failed (${response.status}): ${errorBody || "Invalid response"}`
+        );
       }
 
       guilds = await response.json();
