@@ -2,6 +2,7 @@
 require("dotenv").config();
 
 const express = require("express");
+const cors = require("cors");
 const session = require("express-session");
 const path = require("path");
 const crypto = require("crypto");
@@ -14,19 +15,22 @@ const supabase = createClient(
   process.env.SUPABASE_SECRET_KEY
 );
 const app = express();
+app.set("trust proxy", 1);
 const PORT = process.env.PORT || 3000;
+const DASHBOARD_ORIGIN = "https" + ":" + "/" + "/" + "khl6e.github.io";
 
 const CLIENT_ID = process.env.DISCORD_CLIENT_ID;
 const CLIENT_SECRET = process.env.DISCORD_CLIENT_SECRET;
 const SESSION_SECRET = process.env.SESSION_SECRET;
 
-const REDIRECT_URI = "http://localhost:3000/auth/discord/callback";
+const REDIRECT_URI = "https" + ":" + "/" + "/" + "taniaos-dashboard.onrender.com" + "/auth/discord/callback";
 const DASHBOARD_DIR = path.join(__dirname, "..");
 
 if (!SESSION_SECRET) {
   throw new Error("SESSION_SECRET is missing from .env");
 }
 
+app.use(cors({ origin: DASHBOARD_ORIGIN, credentials: true }));
 app.use(express.json());
 
 app.use(session({
@@ -36,8 +40,8 @@ app.use(session({
   saveUninitialized: false,
   cookie: {
     httpOnly: true,
-    secure: false,
-    sameSite: "lax",
+    secure: true,
+    sameSite: "none",
     maxAge: 24 * 60 * 60 * 1000
   }
 }));
