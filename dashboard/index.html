@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaniaOS Dashboard</title>
+  <link rel="stylesheet" href="/dashboard/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <a href="../index.html" class="brand">
+        <span class="brand-icon">♡</span>
+        <span>TaniaOS</span>
+      </a>
+
+      <div class="sidebar-label">MAIN MENU</div>
+
+      <nav>
+        <a href="#overview" class="nav-link active">⌂ <span>Overview</span></a>
+        <a href="#moderation" class="nav-link">✧ <span>Moderation</span></a>
+        <a href="#automod" class="nav-link">♡ <span>AutoMod</span></a>
+        <a href="#welcome" class="nav-link">✿ <span>Welcome</span></a>
+        <a href="#music" class="nav-link">♫ <span>Music</span></a>
+        <a href="#economy" class="nav-link">₊˚ <span>Economy</span></a>
+        <a href="#roles" class="nav-link">♧ <span>Roles</span></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="../docs/index.html">Documentation ↗</a>
+        <a href="../index.html">Main Website ↗</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">TANIAOS CONTROL PANEL</p>
+          <h1>Dashboard</h1>
+        </div>
+
+        <button class="connect-button" id="connectDiscord">
+          Discord Account
+        </button>
+        <button class="disconnect-button" id="logoutDiscord" type="button" hidden>
+          Disconnect
+        </button>
+      </header>
+
+      <section class="welcome-banner" id="overview">
+        <div>
+          <p class="banner-small">WELCOME TO YOUR DASHBOARD ♡</p>
+          <h2>Manage your server<br>the cute way.</h2>
+          <p class="banner-description">
+            Your TaniaOS settings, moderation tools, and server features all in one place.
+          </p>
+        </div>
+        <div class="banner-decoration">♡</div>
+      </section>
+
+      <section class="server-section" id="server">
+        <div>
+          <h2>Your server</h2>
+          <p class="section-description">Choose a Discord server to manage.</p>
+        </div>
+
+        <div class="server-card">
+          <div class="server-icon" id="serverIcon">♡</div>
+
+          <div class="server-info">
+            <strong id="serverName">Loading your servers...</strong>
+            <p id="serverDescription">Fetching your Discord server list.</p>
+
+            <select id="serverSelect" class="server-select">
+              <option value="">Choose a server</option>
+            </select>
+          </div>
+
+          <span class="server-status" id="serverStatus">Loading...</span>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon">✧</span>
+          <p>Moderation</p>
+          <h3>Ready</h3>
+          <span>Configure your tools</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">♡</span>
+          <p>AutoMod</p>
+          <h3>Ready</h3>
+          <span>Manage protection</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">♫</span>
+          <p>Music</p>
+          <h3>Ready</h3>
+          <span>Customize music settings</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">♧</span>
+          <p>Server tools</p>
+          <h3>Ready</h3>
+          <span>Manage your features</span>
+        </div>
+      </section>
+
+      <section class="settings-section" id="moderation">
+        <div class="section-heading">
+          <div>
+            <h2>Moderation settings</h2>
+            <p class="section-description">Manage your server's moderation features.</p>
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <div class="setting-row modlogs-setting">
+            <div class="modlogs-content">
+              <strong>Moderation logs</strong>
+              <p>Choose where TaniaOS sends moderation action logs.</p>
+              <select id="modLogsChannel" aria-label="Moderation log channel">
+                <option value="">Loading channels...</option>
+              </select>
+              <p id="modLogsMessage" class="modlogs-message" aria-live="polite">
+                Choose a server to load moderation log settings.
+              </p>
+            </div>
+            <button type="button" id="saveModLogs" class="modlogs-save">
+              Save
+            </button>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <strong>Delete message logs</strong>
+              <p>Track deleted messages in your server.</p>
+            </div>
+            <span class="coming-soon">Coming soon</span>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <strong>Edit message logs</strong>
+              <p>Track edited messages in your server.</p>
+            </div>
+            <span class="coming-soon">Coming soon</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-section" id="automod">
+        <div class="section-heading">
+          <div>
+            <h2>AutoMod</h2>
+            <p class="section-description">Manage automatic protections for your selected server.</p>
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <div class="setting-row">
+            <div>
+              <strong>Spam protection</strong>
+              <p>Detect rapid repeated messages.</p>
+            </div>
+            <label class="dashboard-toggle">
+              <input type="checkbox" id="automodSpam">
+              <span class="toggle-track"></span>
+            </label>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <strong>Duplicate message protection</strong>
+              <p>Detect repeated message content.</p>
+            </div>
+            <label class="dashboard-toggle">
+              <input type="checkbox" id="automodDuplicates">
+              <span class="toggle-track"></span>
+            </label>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <strong>Mention protection</strong>
+              <p>Help prevent excessive user mentions.</p>
+            </div>
+            <label class="dashboard-toggle">
+              <input type="checkbox" id="automodMentions">
+              <span class="toggle-track"></span>
+            </label>
+          </div>
+
+          <p id="automodMessage" class="automod-message" aria-live="polite">
+            Choose a server to load its AutoMod settings.
+          </p>
+        </div>
+      </section>
+
+      <section class="settings-section" id="welcome">
+        <div class="section-heading">
+          <div>
+            <h2>Welcome messages</h2>
+            <p class="section-description">Customize how new members are greeted.</p>
+          </div>
+        </div>
+
+        <div class="placeholder-card">
+          <span>✿</span>
+          <strong>Welcome settings are coming soon.</strong>
+          <p>You'll be able to customize welcome messages here.</p>
+        </div>
+      </section>
+
+      <section class="settings-section" id="music">
+        <div class="section-heading">
+          <div>
+            <h2>Music settings</h2>
+            <p class="section-description">Customize the music experience.</p>
+          </div>
+        </div>
+
+        <div class="placeholder-card">
+          <span>♫</span>
+          <strong>Music settings are coming soon.</strong>
+          <p>Manage music preferences and DJ settings here.</p>
+        </div>
+      </section>
+
+      <section class="settings-section" id="economy">
+        <div class="section-heading">
+          <div>
+            <h2>Economy settings</h2>
+            <p class="section-description">Manage your server's economy features.</p>
+          </div>
+        </div>
+
+        <div class="placeholder-card">
+          <span>₊˚</span>
+          <strong>Economy settings are coming soon.</strong>
+          <p>Customize coins and economy features here.</p>
+        </div>
+      </section>
+
+      <section class="settings-section" id="roles">
+        <div class="section-heading">
+          <div>
+            <h2>Role management</h2>
+            <p class="section-description">Manage role-related features.</p>
+          </div>
+        </div>
+
+        <div class="placeholder-card">
+          <span>♧</span>
+          <strong>Role settings are coming soon.</strong>
+          <p>Manage your role tools and settings here.</p>
+        </div>
+      </section>
+
+      <footer>
+        <span>TaniaOS • meow! ♡</span>
+        <span>Made with love.</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/dashboard/script.js"></script>
+</body>
+</html>
