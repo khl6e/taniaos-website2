@@ -258,10 +258,6 @@ app.get("/auth/discord/callback", requireConfig, async (req, res) => {
 
 // PROTECTED DASHBOARD
 app.get("/dashboard", requireLogin, (req, res) => {
-  res.redirect("/dashboard/");
-});
-
-app.get("/dashboard/", requireLogin, (req, res) => {
   res.sendFile(path.join(DASHBOARD_DIR, "index.html"));
 });
 
