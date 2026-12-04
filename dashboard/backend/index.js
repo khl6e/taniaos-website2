@@ -4,6 +4,8 @@ require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const session = require("express-session");
+const PgSession = require("connect-pg-simple")(session);
+const { Pool } = require("pg");
 const path = require("path");
 const crypto = require("crypto");
 const fs = require("fs");
@@ -32,10 +34,20 @@ if (!SESSION_SECRET) {
 
 app.use(cors({ origin: DASHBOARD_ORIGIN, credentials: true }));
 app.use(express.json());
+const pgPool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+  ssl: { rejectUnauthorized: false }
+});
 
+const sessionStore = new PgSession({
+  pool: pgPool,
+  tableName: "express_sessions",
+  createTableIfMissing: false
+});
 app.use(session({
   name: "taniaos.sid",
   secret: SESSION_SECRET,
+  store: sessionStore,
   resave: false,
   saveUninitialized: false,
   cookie: {
