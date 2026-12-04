@@ -6,6 +6,8 @@ const cors = require("cors");
 const session = require("express-session");
 const PgSession = require("connect-pg-simple")(session);
 const { Pool } = require("pg");
+const dns = require("node:dns");
+dns.setDefaultResultOrder("ipv4first");
 const path = require("path");
 const crypto = require("crypto");
 const fs = require("fs");
